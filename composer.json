@@ -1,0 +1,32 @@
+{
+  "name": "awit/slightlycoloredbackend",
+  "type": "typo3-cms-extension",
+  "description": "Slightly Colored Backend - Individual accent colors for backend module icons and the loading progress bar.",
+  "homepage": "https://awit.biz",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Andreas Werner",
+      "email": "a.werner@awit.de",
+      "homepage": "https://awit.biz"
+    }
+  ],
+  "require": {
+    "typo3/cms-backend": "^14.3",
+    "typo3/cms-core": "^14.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Awit\\SlightlyColoredBackend\\": "Classes/"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "slightlycoloredbackend",
+      "version": "0.8.0",
+      "Package": {
+        "providesPackages": {}
+      }
+    }
+  }
+}

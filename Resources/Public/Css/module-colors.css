@@ -1,0 +1,62 @@
+/* Accents from the former, individually colored module icons. */
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="dashboard"] { --typo3-icons-accent: #a71e67; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="web_layout"] { --typo3-icons-accent: #ee812c; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="page_preview"] { --typo3-icons-accent: #ce3934; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="records"] { --typo3-icons-accent: #bf6038; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="content_csseo"] { --typo3-icons-accent: #83bb46; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="content_csseo_index"] { --typo3-icons-accent: #43864c; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="web_FormFormbuilder"] { --typo3-icons-accent: #407fae; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="manage_search_index"] { --typo3-icons-accent: #43864c; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="recycler"] { --typo3-icons-accent: #676c6e; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="content_status"] { --typo3-icons-accent: #6ba7d8; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="mail"] { --typo3-icons-accent: #f0a000; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="media_csseo"] { --typo3-icons-accent: #86bc46; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="media_management"] { --typo3-icons-accent: #4b7d46; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="site_configuration"] { --typo3-icons-accent: #4c9b93; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="redirects"] { --typo3-icons-accent: #4c8ef1; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="pagetsconfig"] { --typo3-icons-accent: #205a91; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="web_ts"] { --typo3-icons-accent: #a02ec4; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_maintenance"] { --typo3-icons-accent: #d03935; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_settings"] { --typo3-icons-accent: #245c93; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_upgrade"] { --typo3-icons-accent: #6fa2cf; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_environment"] { --typo3-icons-accent: #448a55; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="content_security_policy"] { --typo3-icons-accent: #2a5891; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="extensionmanager"] { --typo3-icons-accent: #f28a2d; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="extensionmanager"] .modulemenu-icon::before {
+  position: absolute;
+  inset: 0;
+  background: url("../Icons/module-extensionmanager.svg") center / contain no-repeat;
+  content: "";
+}
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="extensionmanager"] .modulemenu-icon > .icon {
+  visibility: hidden;
+}
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="mail_wizard"] { --typo3-icons-accent: #087da5; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="mail_recipient"] { --typo3-icons-accent: #087da5; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="mail_report"] { --typo3-icons-accent: #087da5; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="mail_queue"] { --typo3-icons-accent: #087da5; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="permissions_pages"] { --typo3-icons-accent: #19594d; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="backend_user_management"] { --typo3-icons-accent: #4c90ef; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="scheduler"] { --typo3-icons-accent: #fa5c4c; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_database"] { --typo3-icons-accent: #438a5c; }
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="system_config"] { --typo3-icons-accent: #f28a2d; }
+/* Optional modules from other installations. */
+.scaffold-sidebar .modulemenu-action:is([data-modulemenu-identifier="dce"], [data-modulemenu-identifier$="_dce"]) { --typo3-icons-accent: #ef1851; }
+.scaffold-sidebar .modulemenu-action:is([data-modulemenu-identifier="reactions"], [data-modulemenu-identifier$="_reactions"]) { --typo3-icons-accent: #ed1766; }
+.scaffold-sidebar .modulemenu-action:is([data-modulemenu-identifier="webhooks"], [data-modulemenu-identifier$="_webhooks"]) { --typo3-icons-accent: #6115e9; }
+
+/* These extension icons have no accent-colored SVG paths of their own. */
+.scaffold-sidebar .modulemenu-action:is(
+  [data-modulemenu-identifier="content_csseo"],
+  [data-modulemenu-identifier="content_csseo_index"],
+  [data-modulemenu-identifier="media_csseo"]
+) .modulemenu-icon::after {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  width: 7px;
+  height: 7px;
+  background: var(--typo3-icons-accent);
+  border-radius: 50%;
+  content: "";
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages">
+    <body>
+      <trans-unit id="colorStyle"><source>Backend icon color style</source><target>Farbschema für Backend-Icons</target></trans-unit>
+      <trans-unit id="defaultColorStyle"><source>Default color style: Used when a backend user has not selected an individual style.</source><target>Standard-Farbschema: Wird verwendet, wenn ein Backend-Nutzer kein eigenes Farbschema ausgewählt hat.</target></trans-unit>
+      <trans-unit id="useGlobalDefault"><source>Use global default</source><target>Globale Vorgabe verwenden</target></trans-unit>
+      <trans-unit id="standard"><source>Standard</source><target>Standard</target></trans-unit>
+      <trans-unit id="lightColored"><source>Light colored</source><target>Leicht farbig</target></trans-unit>
+      <trans-unit id="colored"><source>Colored</source><target>Farbig</target></trans-unit>
+    </body>
+  </file>
+</xliff>

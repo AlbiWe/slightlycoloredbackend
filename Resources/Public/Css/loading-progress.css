@@ -1,0 +1,3 @@
+typo3-backend-content-navigation[identifier="backend"] [slot="content"] > typo3-backend-progress-bar {
+    --progress-bar-color-primary: #ff8700;
+}

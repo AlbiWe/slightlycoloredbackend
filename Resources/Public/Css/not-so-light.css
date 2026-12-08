@@ -1,0 +1,28 @@
+/* A compact colored tile with a white icon for each module. */
+.scaffold-sidebar .modulemenu-action .modulemenu-icon {
+  background-color: var(--typo3-icons-accent);
+  border-radius: 4px;
+}
+
+.scaffold-sidebar .modulemenu-action .modulemenu-icon > .icon {
+  color: #fff;
+  --icon-color-accent: #fff;
+  filter: brightness(0) invert(1);
+}
+
+.scaffold-sidebar .modulemenu-action[data-modulemenu-identifier="extensionmanager"] .modulemenu-icon::before {
+  background-image: url("../Icons/module-extensionmanager-color.svg");
+}
+
+.scaffold-sidebar .modulemenu-action:is(
+  [data-modulemenu-identifier="content_csseo"],
+  [data-modulemenu-identifier="content_csseo_index"],
+  [data-modulemenu-identifier="media_csseo"]
+) .modulemenu-icon::after {
+  display: none;
+}
+
+typo3-backend-content-navigation[identifier="backend"] [slot="content"] > typo3-backend-progress-bar {
+  --progress-track-color: #ff8700;
+  --progress-bar-color-primary: #777;
+}
